@@ -1,0 +1,15 @@
+<mat-toolbar>
+  <mat-toolbar-row>
+    <img src="https://img.logo.dev/thewinesquare.com?token=pk_AZQmM_oCToSxfjFsoxM0mQ"
+         alt="The Wine Square logo"
+         height="36"
+         style="margin-right: 8px"/>
+    <span>The Wine Square Cellar Management Platform</span>
+    <div class="mat-spacer"></div>
+    @for (option of options(); track option.label) {
+      <a mat-button [routerLink]="option.link" routerLinkActive="active">{{ option.label | translate}}</a>
+    }
+    <app-language-switcher/>
+  </mat-toolbar-row>
+</mat-toolbar>
+<router-outlet/>

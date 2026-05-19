@@ -1,0 +1,96 @@
+{
+  "cellars": [
+    {
+      "id": 1,
+      "name": "Reds Cellar",
+      "wineType": "reds",
+      "capacity": 50
+    },
+    {
+      "id": 2,
+      "name": "Whites Cellar",
+      "wineType": "whites",
+      "capacity": 40
+    },
+    {
+      "id": 3,
+      "name": "Sparkling Cellar",
+      "wineType": "sparkling",
+      "capacity": 30
+    },
+    {
+      "id": 4,
+      "name": "Rose Cellar",
+      "wineType": "rose",
+      "capacity": 25
+    },
+    {
+      "id": 5,
+      "name": "Dessert Cellar",
+      "wineType": "dessert",
+      "capacity": 20
+    },
+    {
+      "id": 6,
+      "name": "Port Cellar",
+      "wineType": "port",
+      "capacity": 15
+    }
+  ],
+  "preservation-items": [
+    {
+      "id": 1,
+      "cellarId": 1,
+      "wineType": "reds",
+      "wineId": 1,
+      "wineName": "Cabernet Sauvignon",
+      "quantity": 5,
+      "registeredAt": "2026-01-10T10:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "cellarId": 1,
+      "wineType": "reds",
+      "wineId": 2,
+      "wineName": "Merlot Reserve",
+      "quantity": 3,
+      "registeredAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "cellarId": 2,
+      "wineType": "whites",
+      "wineId": 10,
+      "wineName": "Chardonnay Oak",
+      "quantity": 8,
+      "registeredAt": "2026-02-01T10:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "cellarId": 2,
+      "wineType": "whites",
+      "wineId": 11,
+      "wineName": "Montrachet Grand Cru Marquis de Laguiche 2002",
+      "quantity": 2,
+      "registeredAt": "2026-05-19T22:24:38.098Z"
+    },
+    {
+      "id": 5,
+      "cellarId": 5,
+      "wineType": "dessert",
+      "wineId": 1,
+      "wineName": "Eszencia 1999",
+      "quantity": 10,
+      "registeredAt": "2026-05-19T22:26:28.582Z"
+    },
+    {
+      "id": 6,
+      "cellarId": 2,
+      "wineType": "whites",
+      "wineId": 11,
+      "wineName": "Montrachet Grand Cru Marquis de Laguiche 2002",
+      "quantity": 18,
+      "registeredAt": "2026-05-19T22:41:59.430Z"
+    }
+  ]
+}

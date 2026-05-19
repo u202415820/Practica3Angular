@@ -1,0 +1,20 @@
+<mat-card appearance="outlined" style="width: 100%">
+  <mat-card-header>
+    <mat-card-title>{{ cellar().name }}</mat-card-title>
+  </mat-card-header>
+
+  <mat-card-content>
+    @if (store.getItemsByCellarId(cellar().id)().length === 0) {
+      <p>{{ 'home.empty' | translate }}</p>
+    } @else {
+      @for (item of store.getItemsByCellarId(cellar().id)(); track item.id) {
+        <p>{{ item.wineName }} — {{ item.quantity }}</p>
+      }
+    }
+  </mat-card-content>
+
+  <mat-card-footer>
+    <p>{{ 'home.total-bottles' | translate }}: {{ store.getTotalBottlesByCellarId(cellar().id)() }}</p>
+    <p>{{ 'home.available-capacity' | translate }}: {{ store.getAvailableCapacity(cellar().id, cellar().capacity)() }}</p>
+  </mat-card-footer>
+</mat-card>

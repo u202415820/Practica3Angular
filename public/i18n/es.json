@@ -1,0 +1,34 @@
+{
+  "option": {
+    "home": "Inicio",
+    "new-preservation-item": "Nuevo Item de Preservación"
+  },
+  "home": {
+    "title": "Inicio",
+    "content": "Productos Diseñados para Bodegas de Vino.",
+    "my-wine-cellars": "Mis Bodegas de Vino",
+    "empty": "Vacío",
+    "total-bottles": "Total de Botellas",
+    "available-capacity": "Capacidad Disponible"
+  },
+  "preservation-item": {
+    "title": "Nuevo Item de Preservación",
+    "subtitle": "Agrega Botellas de Vino a Tu Bodega",
+    "wine-type": "Tipo de Vino",
+    "wine": "Vino",
+    "quantity": "Cantidad",
+    "create": "Crear",
+    "cancel": "Cancelar",
+    "error": {
+      "wine-type-required": "El tipo de vino es requerido",
+      "wine-required": "El vino es requerido",
+      "quantity-required": "La cantidad es requerida",
+      "quantity-exceeded": "La cantidad supera la capacidad disponible"
+    }
+  },
+  "page-not-found": {
+    "title": "Página no encontrada",
+    "content": "La ruta <strong>{{ invalid_path }}</strong> no fue encontrada",
+    "go-home": "Ir al Inicio"
+  }
+}

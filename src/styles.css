@@ -1,1 +1,13 @@
-/* You can add global styles to this file, and also import other style files */
+.mat-spacer {
+  flex: 1 1 auto;
+}
+
+.container-with-spacing {
+  padding: 24px;
+}
+
+mat-toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}

@@ -1,0 +1,50 @@
+<div class="container-with-spacing">
+  <h1>{{ 'preservation-item.title' | translate }}</h1>
+  <h2>{{ 'preservation-item.subtitle' | translate }}</h2>
+
+  <form [formGroup]="form" (ngSubmit)="submit()">
+
+    <mat-form-field appearance="fill">
+      <mat-label>{{ 'preservation-item.wine-type' | translate }}</mat-label>
+      <mat-select formControlName="wineType" (selectionChange)="onWineTypeChange($event.value)">
+        @for (type of wineTypes; track type) {
+          <mat-option [value]="type">{{ type }}</mat-option>
+        }
+      </mat-select>
+      @if (form.get('wineType')!.touched && form.get('wineType')!.hasError('required')) {
+        <mat-error>{{ 'preservation-item.error.wine-type-required' | translate }}</mat-error>
+      }
+    </mat-form-field>
+
+    <mat-form-field appearance="fill">
+      <mat-label>{{ 'preservation-item.wine' | translate }}</mat-label>
+      <mat-select formControlName="wineId">
+        @for (wine of wines(); track wine.id) {
+          <mat-option [value]="wine.id">{{ wine.wine }}</mat-option>
+        }
+      </mat-select>
+      @if (form.get('wineId')!.touched && form.get('wineId')!.hasError('required')) {
+        <mat-error>{{ 'preservation-item.error.wine-required' | translate }}</mat-error>
+      }
+    </mat-form-field>
+
+    <mat-form-field appearance="fill">
+      <mat-label>{{ 'preservation-item.quantity' | translate }}</mat-label>
+      <input matInput formControlName="quantity" required>
+      @if (form.get('quantity')!.touched && form.get('quantity')!.hasError('required')) {
+        <mat-error>{{ 'preservation-item.error.quantity-required' | translate }}</mat-error>
+      }
+      @if (form.get('quantity')!.touched && form.get('quantity')!.hasError('quantityExceeded')) {
+        <mat-error>{{ 'preservation-item.error.quantity-exceeded' | translate }}</mat-error>
+      }
+    </mat-form-field>
+
+    <button mat-raised-button color="primary" type="submit" [disabled]="form.invalid">
+      {{ 'preservation-item.create' | translate }}
+    </button>
+    <button mat-button type="button" (click)="cancel()">
+      {{ 'preservation-item.cancel' | translate }}
+    </button>
+
+  </form>
+</div>

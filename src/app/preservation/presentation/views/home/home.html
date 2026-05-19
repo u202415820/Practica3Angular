@@ -1,0 +1,22 @@
+<div class="container-with-spacing">
+  <h1>{{ 'home.title' | translate }}</h1>
+  <p>{{ 'home.content' | translate }}</p>
+
+  <h2>{{ 'home.my-wine-cellars' | translate }}</h2>
+
+  @if (store.loading()) {
+    <mat-spinner diameter="40"></mat-spinner>
+  }
+
+  @if (store.error()) {
+    <p>{{ store.error() }}</p>
+  }
+
+  <mat-grid-list cols="2" rowHeight="300px" gutterSize="16px">
+    @for (cellar of store.cellars(); track cellar.id) {
+      <mat-grid-tile>
+        <app-cellar-summary [cellar]="cellar"/>
+      </mat-grid-tile>
+    }
+  </mat-grid-list>
+</div>

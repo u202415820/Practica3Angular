@@ -1,0 +1,34 @@
+{
+  "option": {
+    "home": "Home",
+    "new-preservation-item": "New Preservation Item"
+  },
+  "home": {
+    "title": "Home",
+    "content": "Engineered Products for Wine Cellars.",
+    "my-wine-cellars": "My Wine Cellars",
+    "empty": "Empty",
+    "total-bottles": "Total Bottles",
+    "available-capacity": "Available Capacity"
+  },
+  "preservation-item": {
+    "title": "New Preservation Item",
+    "subtitle": "Add Wine Bottles to Your Cellar",
+    "wine-type": "Wine Type",
+    "wine": "Wine",
+    "quantity": "Quantity",
+    "create": "Create",
+    "cancel": "Cancel",
+    "error": {
+      "wine-type-required": "Wine type is required",
+      "wine-required": "Wine is required",
+      "quantity-required": "Quantity is required",
+      "quantity-exceeded": "Quantity exceeds available capacity"
+    }
+  },
+  "page-not-found": {
+    "title": "Page not found",
+    "content": "The path <strong>{{ invalid_path }}</strong> was not found",
+    "go-home": "Go Home"
+  }
+}

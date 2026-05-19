@@ -1,0 +1,7 @@
+.container-with-spacing {
+  padding: 24px;
+}
+
+mat-grid-tile {
+  overflow: visible;
+}
